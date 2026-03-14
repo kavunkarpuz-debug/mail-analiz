@@ -27,7 +27,7 @@ Kullanici bu skill'i calistirdiginda asagidaki adimlari takip et:
 
 2. Asagidaki komutu calistir:
 ```
-python "C:\Users\tugrademirors\OneDrive\Masaüstü\Satın Alma\mail_analyzer\outlook_mail_analyzer.py" --folder "<KlasörAdı>" [--categorize] [--output "<dosya_yolu>"]
+python "C:\Projeler\Satın Alma\mail_analyzer\outlook_mail_analyzer.py" --folder "<KlasörAdı>" [--categorize] [--output "<dosya_yolu>"]
 ```
 
 3. Script ciktisini kullaniciya goster ve ozetle.

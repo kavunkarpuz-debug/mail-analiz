@@ -32,10 +32,10 @@ python "C:\Projeler\Satın Alma\mail_analyzer\outlook_mail_analyzer.py" --folder
 
 3. Script ciktisini kullaniciya goster ve ozetle.
 
-## OUTLOOK GUVENLIK KURALLARI
-- Bu script SADECE OKUMA yapar
-- Outlook'ta HICBIR degisiklik yapilmaz (mail silme, tasima, guncelleme YASAK)
-- Sadece mail iceriklerini okur ve firma bilgilerini cikarir
+## OUTLOOK KURALI (istisnasız)
+- Outlook'ta yalnızca mail okumak (ekleri kaydetmek dahil) ve Taslaklar'a yeni taslak kaydetmek serbest.
+- Gönderme, klasörler arası taşıma, silme, klasör oluşturma, kategori/bayrak/okundu değişikliği yapılmaz.
+- Bu skill sadece mail içeriklerini okur ve firma bilgilerini çıkarır.
 
 ## Cikti
 - Excel dosyasi varsayilan olarak CWD'ye (current working directory) kaydedilir

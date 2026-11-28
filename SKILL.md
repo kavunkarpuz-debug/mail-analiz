@@ -1,3 +1,8 @@
+---
+name: mail-analiz
+description: Outlook Gelen Kutusu altındaki bir klasörün maillerinden firma iletişim bilgilerini çıkarıp Excel'e yazar; istenirse tedarikçi kategorileri sheet'i ekler. Kullanıcı /mail-analiz <klasör> yazdığında veya bir Outlook klasöründeki firmaların iletişim listesini Excel'e almak istediğinde kullan. Sadece okur, Outlook'ta hiçbir şeyi değiştirmez.
+---
+
 # /mail-analiz Skill
 
 Outlook Gelen Kutusu altindaki belirtilen klasorden firma iletisim bilgilerini cikarip Excel'e yazar.

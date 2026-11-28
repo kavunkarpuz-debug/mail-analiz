@@ -32,8 +32,10 @@ Kullanici bu skill'i calistirdiginda asagidaki adimlari takip et:
 
 2. Asagidaki komutu calistir:
 ```
-python "C:\Projeler\Satın Alma\mail_analyzer\outlook_mail_analyzer.py" --folder "<KlasörAdı>" [--categorize] [--output "<dosya_yolu>"]
+python "C:\Projeler\Satın Alma uygulamaları\mail_analyzer\outlook_mail_analyzer.py" --folder "<KlasörAdı>" [--categorize] [--output "<dosya_yolu>"] [--max 3000]
 ```
+
+Script Outlook'u ortak kilit (`outlook_helper.outlook_lock`) içinde okur ve en fazla `--max` mail tarar (varsayılan 3000). Sınıra ulaşılırsa çıktıda uyarı verir; kullanıcıya bildir.
 
 3. Script ciktisini kullaniciya goster ve ozetle.
 
